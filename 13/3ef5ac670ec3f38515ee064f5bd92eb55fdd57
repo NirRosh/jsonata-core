@@ -1,0 +1,19 @@
+tests/python/test_regex_flags.py
+  s_88981f966fadba::t_78446eea401286 49-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "133ef5ac670ec3f38515ee064f5bd92eb55fdd57",
+  "prompts": {},
+  "sessions": {
+    "s_88981f966fadba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb79ab2b-eeee-4313-bbf0-f69e079c8908",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "NirRosh <nir.r@bringits.com>"
+    }
+  }
+}
