@@ -1,0 +1,26 @@
+src/functions.rs
+  s_88981f966fadba::t_135f94a2b7f8fb 136-137
+  s_88981f966fadba::t_4cd838fdc7fd90 426-482
+tests/integration_test.rs
+  s_88981f966fadba::t_6cd63c7a9e2bfc 4864-4890
+  s_88981f966fadba::t_19de2f77034076 4861-4863
+  s_88981f966fadba::t_780adbb7d30509 4859-4860
+CHANGELOG.md
+  s_88981f966fadba::t_b74ca3bdf00edc 20-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "8abe46e272fd8bcd2295600cf5ddd62cb8c6fcc7",
+  "prompts": {},
+  "sessions": {
+    "s_88981f966fadba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb79ab2b-eeee-4313-bbf0-f69e079c8908",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "NirRosh <nir.r@bringits.com>"
+    }
+  }
+}
