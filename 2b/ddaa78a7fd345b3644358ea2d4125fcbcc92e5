@@ -1,0 +1,33 @@
+tests/python/test_regex_flags.py
+  s_88981f966fadba::t_9b7f04bd92166e 49-55
+tests/integration_test.rs
+  s_88981f966fadba::t_14bade1a4f78b5 4846
+  s_88981f966fadba::t_9b7f04bd92166e 4817-4845,4847-4862
+src/functions.rs
+  s_88981f966fadba::t_44f1f99fbec2cd 929,956,1195,1209,1261-1262,1264,1269-1270,1273-1274,1278-1280,1282
+  s_88981f966fadba::t_387034c67cabcf 75-158,167,199,228-233,235-240
+  s_88981f966fadba::t_9b7f04bd92166e 166,1272,1298-1302
+  s_88981f966fadba::t_c913551ca4d19e 220,234
+CHANGELOG.md
+  s_88981f966fadba::t_9b7f04bd92166e 12-18
+Cargo.toml
+  s_88981f966fadba::t_d758c4bdbdc2e8 67
+Cargo.lock
+  s_88981f966fadba::t_457f84e451990a 121-129,136,139-144,429-439,605,812-813
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "2bddaa78a7fd345b3644358ea2d4125fcbcc92e5",
+  "prompts": {},
+  "sessions": {
+    "s_88981f966fadba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb79ab2b-eeee-4313-bbf0-f69e079c8908",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "NirRosh <nir.r@bringits.com>"
+    }
+  }
+}
